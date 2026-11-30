@@ -1,2 +1,17 @@
-# personal-llm-wiki
-Curated daily notes, source links, and topic pages.
+# Personal LLM Wiki
+
+A running notebook of ideas worth revisiting.
+
+## Daily log
+
+- **2026-11-30** · [Embo Cortex and humanoid robot control](topics/embo-cortex.md)
+
+## Topics
+
+- **Robotics and embodied AI** · [Embo Cortex](topics/embo-cortex.md)
+
+## How to add a note
+
+In ChatGPT, say “Save this to my wiki” and share a link, an excerpt, or your own observation. For a source behind a login, use the connected browser if available or share the relevant text.
+
+For each item, record the date, original link, a short summary in your own words, what makes it worth keeping, and any unanswered questions. Prefer the original announcement or paper when available. Distinguish the source’s claims from independent evidence. Add a dated link above and update an existing topic page when the same subject comes up again. Commit the Markdown changes to this repository and return the saved link.
