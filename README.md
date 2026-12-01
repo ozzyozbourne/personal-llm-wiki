@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [Omni-Reason video reasoning](topics/omni-reason.md)
 - **2026-12-01** · [Measure Then Revise](topics/measure-then-revise-compute-routers.md)
 - **2026-12-01** · [DesignWorld for computer-use agents](topics/designworld.md)
 - **2026-12-01** · [Understanding Reasoning from Pretraining to Post-Training](topics/reasoning-pretraining-to-post-training.md)
@@ -82,7 +83,7 @@ A running notebook of ideas worth revisiting.
 - **GPU architecture** · [Blackwell SM120 barrier scoreboards](topics/blackwell-sm120-barrier-scoreboards.md)
 - **Inference performance** · [AutoScientist for inference tuning](topics/autoscientist-inference-tuning.md) · [NVIDIA and Cerebras disaggregated inference](topics/nvidia-cerebras-disaggregated-inference.md) · [LLM inference engine from scratch](topics/llm-inference-engine-from-scratch.md) · [Home-cluster inference for a 180B MoE](topics/home-cluster-moe-inference.md) · [Nebius Rubin inference efficiency](topics/nebius-rubin-inference-efficiency.md)
 - **Machine learning foundations** · [Stanford CS229 and CS230 cheat sheets](topics/stanford-ml-dl-cheat-sheets.md)
-- **Visual reasoning and representation learning** · [JEPA information collapse on RAVEN](topics/jepa-raven-information-collapse.md)
+- **Visual reasoning and representation learning** · [JEPA information collapse on RAVEN](topics/jepa-raven-information-collapse.md) · [Omni-Reason video reasoning](topics/omni-reason.md)
 - **Deep research agents** · [DR Tulu 2](topics/dr-tulu-2.md)
 - **RAG evaluation** · [UniCoRn benchmark for RAG](topics/unicorn-rag-benchmark.md)
 - **Recurrent models and memory** · [Continuous Memory Machine and Plastic CTM](topics/continuous-memory-machine.md)
