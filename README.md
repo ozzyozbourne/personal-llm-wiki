@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [Deep Reinforcement Learning: From First Principles to Reasoning Models](topics/deep-reinforcement-learning-bista.md)
 - **2026-12-01** · [Dex-S0 dexterous hand controller](topics/dex-s0.md)
 - **2026-12-01** · [RawVLA adaptive robot vision](topics/rawvla.md)
 - **2026-12-01** · [sail-x86 formal ISA specification](topics/sail-x86.md)
@@ -72,6 +73,7 @@ A running notebook of ideas worth revisiting.
 
 ## Topics
 
+- **Reinforcement learning foundations** · [Deep Reinforcement Learning: From First Principles to Reasoning Models](topics/deep-reinforcement-learning-bista.md)
 - **Multimodal adaptation** · [Audio inputs for frozen Inkling 2 Mini](topics/inkling-audio-ridge-adapter.md) · [Multimodal alignment with text JEPA](topics/text-jepa-multimodal-alignment.md)
 - **AI research benchmarks** · [Game Autoresearch Bench](topics/game-autoresearch-bench.md)
 - **GPU architecture** · [Blackwell SM120 barrier scoreboards](topics/blackwell-sm120-barrier-scoreboards.md)
