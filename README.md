@@ -4,6 +4,8 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [Audio inputs for frozen Inkling 2 Mini](topics/inkling-audio-ridge-adapter.md)
+- **2026-12-01** · [Interpretable proof tooling with SMT](topics/interpretable-proof-tooling.md)
 - **2026-12-01** · [Game Autoresearch Bench](topics/game-autoresearch-bench.md)
 - **2026-12-01** · [Blackwell SM120 barrier scoreboards](topics/blackwell-sm120-barrier-scoreboards.md)
 - **2026-12-01** · [TrenTorch learning modules](topics/trentorch-modules.md)
@@ -48,6 +50,7 @@ A running notebook of ideas worth revisiting.
 
 ## Topics
 
+- **Multimodal adaptation** · [Audio inputs for frozen Inkling 2 Mini](topics/inkling-audio-ridge-adapter.md)
 - **AI research benchmarks** · [Game Autoresearch Bench](topics/game-autoresearch-bench.md)
 - **GPU architecture** · [Blackwell SM120 barrier scoreboards](topics/blackwell-sm120-barrier-scoreboards.md)
 - **Inference performance** · [AutoScientist for inference tuning](topics/autoscientist-inference-tuning.md)
@@ -59,7 +62,7 @@ A running notebook of ideas worth revisiting.
 - **Agent infrastructure** · [TimeTravelContainer](topics/timetravelcontainer.md) · [Distributed systems patterns for agents](topics/distributed-systems-agent-patterns.md) · [AgentBox for multi-agent research](topics/agentbox.md)
 - **Distributed ML systems** · [Distributed ML Systems (DistML)](topics/distml-course.md) · [TrenTorch learning modules](topics/trentorch-modules.md)
 - **Diffusion models and memorization** · [RADS for diffusion memorization](topics/rads-diffusion-memorization.md) · [Understanding Diffusion Models](topics/understanding-diffusion-models.md) · [TokenDial for controllable video diffusion](topics/tokendial.md)
-- **Formal methods and verification** · [Formal methods education at Brown CS](topics/brown-formal-methods-education.md)
+- **Formal methods and verification** · [Formal methods education at Brown CS](topics/brown-formal-methods-education.md) · [Interpretable proof tooling with SMT](topics/interpretable-proof-tooling.md)
 - **Model initialization and optimization** · [Transferring Architecture as an Optimization Prior](topics/architecture-as-optimization-prior.md)
 - **Looped transformer architectures** · [Mixture-of-Loops Transformer](topics/mixture-of-loops-transformer.md)
 - **Agent evaluation** · [Hurdle agent evaluations](topics/hurdle-agent-evals.md) · [Anthropic webinar on agent evals](topics/anthropic-agent-evals-webinar.md)
