@@ -4,6 +4,8 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [TLX.ops GPU kernel walkthrough](topics/tlx-ops-gpu-kernels.md)
+- **2026-12-01** · [TVP for speculative decoding](topics/tvp-speculative-decoding.md)
 - **2026-12-01** · [RoboHome simulation scenes](topics/robohome.md)
 - **2026-12-01** · [Correctness for modern systems software](topics/systems-software-correctness.md)
 - **2026-12-01** · [SideQuestions for DSPy decision models](topics/sidequestions-dspy.md)
@@ -87,8 +89,8 @@ A running notebook of ideas worth revisiting.
 - **Reinforcement learning foundations** · [Deep Reinforcement Learning: From First Principles to Reasoning Models](topics/deep-reinforcement-learning-bista.md)
 - **Multimodal adaptation** · [Audio inputs for frozen Inkling 2 Mini](topics/inkling-audio-ridge-adapter.md) · [Multimodal alignment with text JEPA](topics/text-jepa-multimodal-alignment.md)
 - **AI research benchmarks** · [Game Autoresearch Bench](topics/game-autoresearch-bench.md)
-- **GPU architecture** · [Blackwell SM120 barrier scoreboards](topics/blackwell-sm120-barrier-scoreboards.md)
-- **Inference performance** · [AutoScientist for inference tuning](topics/autoscientist-inference-tuning.md) · [NVIDIA and Cerebras disaggregated inference](topics/nvidia-cerebras-disaggregated-inference.md) · [LLM inference engine from scratch](topics/llm-inference-engine-from-scratch.md) · [Home-cluster inference for a 180B MoE](topics/home-cluster-moe-inference.md) · [Nebius Rubin inference efficiency](topics/nebius-rubin-inference-efficiency.md)
+- **GPU architecture** · [Blackwell SM120 barrier scoreboards](topics/blackwell-sm120-barrier-scoreboards.md) · [TLX.ops GPU kernel walkthrough](topics/tlx-ops-gpu-kernels.md)
+- **Inference performance** · [AutoScientist for inference tuning](topics/autoscientist-inference-tuning.md) · [NVIDIA and Cerebras disaggregated inference](topics/nvidia-cerebras-disaggregated-inference.md) · [LLM inference engine from scratch](topics/llm-inference-engine-from-scratch.md) · [Home-cluster inference for a 180B MoE](topics/home-cluster-moe-inference.md) · [Nebius Rubin inference efficiency](topics/nebius-rubin-inference-efficiency.md) · [TVP for speculative decoding](topics/tvp-speculative-decoding.md)
 - **Machine learning foundations** · [Stanford CS229 and CS230 cheat sheets](topics/stanford-ml-dl-cheat-sheets.md)
 - **Visual reasoning and representation learning** · [JEPA information collapse on RAVEN](topics/jepa-raven-information-collapse.md) · [Omni-Reason video reasoning](topics/omni-reason.md)
 - **Deep research agents** · [DR Tulu 2](topics/dr-tulu-2.md)
