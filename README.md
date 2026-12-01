@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-11-30** · [Gameplay data for action-conditioned world models](topics/gameplay-data-world-models.md)
 - **2026-11-30** · [Population-Based Post-Training](topics/population-based-post-training.md)
 - **2026-11-30** · [Redpanda R2](topics/redpanda-r2.md)
 - **2026-11-30** · [Nimbus and Bézier manifolds for model merging](topics/nimbus-model-merging.md)
@@ -20,7 +21,7 @@ A running notebook of ideas worth revisiting.
 - **Continual learning and model merging** · [Nimbus and Bézier manifolds for model merging](topics/nimbus-model-merging.md)
 - **Recursive reasoning and graph neural networks** · [Tiny Recursive Message Passing](topics/tiny-recursive-message-passing.md)
 - **AI research and literature discovery** · [NeurIPS 2026 research map](topics/neurips-2026-research-map.md)
-- **Robotics and embodied AI** · [Embo Cortex](topics/embo-cortex.md) · [The End of Robot Learning](topics/end-of-robot-learning.md) · [Was Robot Learning a Fake Problem?](topics/was-robot-learning-a-fake-problem.md)
+- **Robotics and embodied AI** · [Embo Cortex](topics/embo-cortex.md) · [The End of Robot Learning](topics/end-of-robot-learning.md) · [Was Robot Learning a Fake Problem?](topics/was-robot-learning-a-fake-problem.md) · [Gameplay data for action-conditioned world models](topics/gameplay-data-world-models.md)
 
 ## How to add a note
 
