@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [TrenTorch learning modules](topics/trentorch-modules.md)
 - **2026-12-01** · [AutoScientist for inference tuning](topics/autoscientist-inference-tuning.md)
 - **2026-12-01** · [Stanford CS229 and CS230 cheat sheets](topics/stanford-ml-dl-cheat-sheets.md)
 - **2026-12-01** · [JEPA information collapse on RAVEN](topics/jepa-raven-information-collapse.md)
@@ -52,7 +53,7 @@ A running notebook of ideas worth revisiting.
 - **RAG evaluation** · [UniCoRn benchmark for RAG](topics/unicorn-rag-benchmark.md)
 - **Recurrent models and memory** · [Continuous Memory Machine and Plastic CTM](topics/continuous-memory-machine.md)
 - **Agent infrastructure** · [TimeTravelContainer](topics/timetravelcontainer.md) · [Distributed systems patterns for agents](topics/distributed-systems-agent-patterns.md) · [AgentBox for multi-agent research](topics/agentbox.md)
-- **Distributed ML systems** · [Distributed ML Systems (DistML)](topics/distml-course.md)
+- **Distributed ML systems** · [Distributed ML Systems (DistML)](topics/distml-course.md) · [TrenTorch learning modules](topics/trentorch-modules.md)
 - **Diffusion models and memorization** · [RADS for diffusion memorization](topics/rads-diffusion-memorization.md) · [Understanding Diffusion Models](topics/understanding-diffusion-models.md) · [TokenDial for controllable video diffusion](topics/tokendial.md)
 - **Formal methods and verification** · [Formal methods education at Brown CS](topics/brown-formal-methods-education.md)
 - **Model initialization and optimization** · [Transferring Architecture as an Optimization Prior](topics/architecture-as-optimization-prior.md)
