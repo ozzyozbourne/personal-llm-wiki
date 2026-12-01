@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [LLM inference engine from scratch](topics/llm-inference-engine-from-scratch.md)
 - **2026-12-01** · [So How Big Is the Sim-to-Real Gap?](topics/sim-to-real-gap-toru-lin.md)
 - **2026-12-01** · [Berkeley NLP at NeurIPS 2026](topics/berkeley-nlp-neurips-2026.md)
 - **2026-12-01** · [Multimodal alignment with text JEPA](topics/text-jepa-multimodal-alignment.md)
@@ -58,7 +59,7 @@ A running notebook of ideas worth revisiting.
 - **Multimodal adaptation** · [Audio inputs for frozen Inkling 2 Mini](topics/inkling-audio-ridge-adapter.md) · [Multimodal alignment with text JEPA](topics/text-jepa-multimodal-alignment.md)
 - **AI research benchmarks** · [Game Autoresearch Bench](topics/game-autoresearch-bench.md)
 - **GPU architecture** · [Blackwell SM120 barrier scoreboards](topics/blackwell-sm120-barrier-scoreboards.md)
-- **Inference performance** · [AutoScientist for inference tuning](topics/autoscientist-inference-tuning.md) · [NVIDIA and Cerebras disaggregated inference](topics/nvidia-cerebras-disaggregated-inference.md)
+- **Inference performance** · [AutoScientist for inference tuning](topics/autoscientist-inference-tuning.md) · [NVIDIA and Cerebras disaggregated inference](topics/nvidia-cerebras-disaggregated-inference.md) · [LLM inference engine from scratch](topics/llm-inference-engine-from-scratch.md)
 - **Machine learning foundations** · [Stanford CS229 and CS230 cheat sheets](topics/stanford-ml-dl-cheat-sheets.md)
 - **Visual reasoning and representation learning** · [JEPA information collapse on RAVEN](topics/jepa-raven-information-collapse.md)
 - **Deep research agents** · [DR Tulu 2](topics/dr-tulu-2.md)
