@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-11-30** · [Continuous Memory Machine and Plastic CTM](topics/continuous-memory-machine.md)
 - **2026-11-30** · [Distributed systems patterns for agents](topics/distributed-systems-agent-patterns.md)
 - **2026-11-30** · [TimeTravelContainer](topics/timetravelcontainer.md)
 - **2026-11-30** · [Distributed ML Systems (DistML)](topics/distml-course.md)
@@ -30,6 +31,7 @@ A running notebook of ideas worth revisiting.
 
 ## Topics
 
+- **Recurrent models and memory** · [Continuous Memory Machine and Plastic CTM](topics/continuous-memory-machine.md)
 - **Agent infrastructure** · [TimeTravelContainer](topics/timetravelcontainer.md) · [Distributed systems patterns for agents](topics/distributed-systems-agent-patterns.md)
 - **Distributed ML systems** · [Distributed ML Systems (DistML)](topics/distml-course.md)
 - **Diffusion models and memorization** · [RADS for diffusion memorization](topics/rads-diffusion-memorization.md)
