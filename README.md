@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-11-30** · [Extraneous cognitive load in LLMs](topics/extraneous-cognitive-load-llms.md)
 - **2026-11-30** · [Gameplay data for action-conditioned world models](topics/gameplay-data-world-models.md)
 - **2026-11-30** · [Population-Based Post-Training](topics/population-based-post-training.md)
 - **2026-11-30** · [Redpanda R2](topics/redpanda-r2.md)
@@ -16,6 +17,7 @@ A running notebook of ideas worth revisiting.
 
 ## Topics
 
+- **LLM evaluation and long-context reasoning** · [Extraneous cognitive load in LLMs](topics/extraneous-cognitive-load-llms.md)
 - **LLM post-training** · [Population-Based Post-Training](topics/population-based-post-training.md)
 - **Data infrastructure** · [Redpanda R2](topics/redpanda-r2.md)
 - **Continual learning and model merging** · [Nimbus and Bézier manifolds for model merging](topics/nimbus-model-merging.md)
