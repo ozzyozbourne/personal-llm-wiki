@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-11-30** · [Transferring Architecture as an Optimization Prior](topics/architecture-as-optimization-prior.md)
 - **2026-11-30** · [Mixture-of-Loops Transformer](topics/mixture-of-loops-transformer.md)
 - **2026-11-30** · [Training reasoning models in simulation to use real robots](topics/simulation-trained-robot-use-agents.md)
 - **2026-11-30** · [Robotics learning roadmaps and papers](topics/robotics-learning-roadmaps.md)
@@ -24,6 +25,7 @@ A running notebook of ideas worth revisiting.
 
 ## Topics
 
+- **Model initialization and optimization** · [Transferring Architecture as an Optimization Prior](topics/architecture-as-optimization-prior.md)
 - **Looped transformer architectures** · [Mixture-of-Loops Transformer](topics/mixture-of-loops-transformer.md)
 - **Agent evaluation** · [Hurdle agent evaluations](topics/hurdle-agent-evals.md) · [Anthropic webinar on agent evals](topics/anthropic-agent-evals-webinar.md)
 - **Scaling laws and training dynamics** · [Universal scaling law](topics/universal-scaling-law.md)
