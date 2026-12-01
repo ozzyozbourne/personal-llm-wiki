@@ -4,13 +4,14 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-11-30** · [The End of Robot Learning](topics/end-of-robot-learning.md)
 - **2026-11-30** · [NeurIPS 2026 research map](topics/neurips-2026-research-map.md)
 - **2026-11-30** · [Embo Cortex and humanoid robot control](topics/embo-cortex.md)
 
 ## Topics
 
 - **AI research and literature discovery** · [NeurIPS 2026 research map](topics/neurips-2026-research-map.md)
-- **Robotics and embodied AI** · [Embo Cortex](topics/embo-cortex.md)
+- **Robotics and embodied AI** · [Embo Cortex](topics/embo-cortex.md) · [The End of Robot Learning](topics/end-of-robot-learning.md)
 
 ## How to add a note
 
