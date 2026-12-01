@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-11-30** · [AgentBox for multi-agent research](topics/agentbox.md)
 - **2026-11-30** · [UniCoRn benchmark for RAG](topics/unicorn-rag-benchmark.md)
 - **2026-11-30** · [TokenDial for controllable video diffusion](topics/tokendial.md)
 - **2026-11-30** · [TensorOrbit learned simulator](topics/tensororbit.md)
@@ -37,7 +38,7 @@ A running notebook of ideas worth revisiting.
 
 - **RAG evaluation** · [UniCoRn benchmark for RAG](topics/unicorn-rag-benchmark.md)
 - **Recurrent models and memory** · [Continuous Memory Machine and Plastic CTM](topics/continuous-memory-machine.md)
-- **Agent infrastructure** · [TimeTravelContainer](topics/timetravelcontainer.md) · [Distributed systems patterns for agents](topics/distributed-systems-agent-patterns.md)
+- **Agent infrastructure** · [TimeTravelContainer](topics/timetravelcontainer.md) · [Distributed systems patterns for agents](topics/distributed-systems-agent-patterns.md) · [AgentBox for multi-agent research](topics/agentbox.md)
 - **Distributed ML systems** · [Distributed ML Systems (DistML)](topics/distml-course.md)
 - **Diffusion models and memorization** · [RADS for diffusion memorization](topics/rads-diffusion-memorization.md) · [Understanding Diffusion Models](topics/understanding-diffusion-models.md) · [TokenDial for controllable video diffusion](topics/tokendial.md)
 - **Formal methods and verification** · [Formal methods education at Brown CS](topics/brown-formal-methods-education.md)
