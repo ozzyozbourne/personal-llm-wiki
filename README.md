@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [BioBenchHard evaluation methodology](topics/biobenchhard.md)
 - **2026-12-01** · [TLX.ops GPU kernel walkthrough](topics/tlx-ops-gpu-kernels.md)
 - **2026-12-01** · [TVP for speculative decoding](topics/tvp-speculative-decoding.md)
 - **2026-12-01** · [RoboHome simulation scenes](topics/robohome.md)
@@ -102,7 +103,7 @@ A running notebook of ideas worth revisiting.
 - **Formal methods and verification** · [Formal methods education at Brown CS](topics/brown-formal-methods-education.md) · [Interpretable proof tooling with SMT](topics/interpretable-proof-tooling.md) · [Formally verified compilation from sequential code to dataflow](topics/verified-sequential-to-dataflow.md) · [Teal kernel compilation](topics/teal-kernel-compilation.md) · [sail-x86 formal ISA specification](topics/sail-x86.md) · [Correctness for modern systems software](topics/systems-software-correctness.md)
 - **Model initialization and optimization** · [Transferring Architecture as an Optimization Prior](topics/architecture-as-optimization-prior.md) · [Geometric imprinting in pretraining](topics/geometric-imprinting.md)
 - **Looped transformer architectures** · [Mixture-of-Loops Transformer](topics/mixture-of-loops-transformer.md) · [Looped Gemma 4 in MLX](topics/looped-gemma-4-mlx.md) · [MoLo: Mixture of Looped Modalities](topics/molo-looped-modalities.md)
-- **Agent evaluation** · [Hurdle agent evaluations](topics/hurdle-agent-evals.md) · [Anthropic webinar on agent evals](topics/anthropic-agent-evals-webinar.md) · [Alem multi-agent coordination benchmark](topics/alem-multi-agent-benchmark.md) · [Evaluating agent skills](topics/evaluating-agent-skills.md) · [DesignWorld for computer-use agents](topics/designworld.md)
+- **Agent evaluation** · [Hurdle agent evaluations](topics/hurdle-agent-evals.md) · [Anthropic webinar on agent evals](topics/anthropic-agent-evals-webinar.md) · [Alem multi-agent coordination benchmark](topics/alem-multi-agent-benchmark.md) · [Evaluating agent skills](topics/evaluating-agent-skills.md) · [DesignWorld for computer-use agents](topics/designworld.md) · [BioBenchHard evaluation methodology](topics/biobenchhard.md)
 - **Scaling laws and training dynamics** · [Universal scaling law](topics/universal-scaling-law.md)
 - **AI engineering and research projects** · [Project ideas for enterprise AI and AI research](topics/enterprise-ai-and-research-projects.md)
 - **LLM evaluation and long-context reasoning** · [Extraneous cognitive load in LLMs](topics/extraneous-cognitive-load-llms.md)
