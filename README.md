@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-11-30** · [TensorOrbit learned simulator](topics/tensororbit.md)
 - **2026-11-30** · [Understanding Diffusion Models](topics/understanding-diffusion-models.md)
 - **2026-11-30** · [Continuous Memory Machine and Plastic CTM](topics/continuous-memory-machine.md)
 - **2026-11-30** · [Distributed systems patterns for agents](topics/distributed-systems-agent-patterns.md)
@@ -48,7 +49,7 @@ A running notebook of ideas worth revisiting.
 - **Continual learning and model merging** · [Nimbus and Bézier manifolds for model merging](topics/nimbus-model-merging.md)
 - **Recursive reasoning and graph neural networks** · [Tiny Recursive Message Passing](topics/tiny-recursive-message-passing.md)
 - **AI research and literature discovery** · [NeurIPS 2026 research map](topics/neurips-2026-research-map.md)
-- **Robotics and embodied AI** · [Embo Cortex](topics/embo-cortex.md) · [The End of Robot Learning](topics/end-of-robot-learning.md) · [Was Robot Learning a Fake Problem?](topics/was-robot-learning-a-fake-problem.md) · [Gameplay data for action-conditioned world models](topics/gameplay-data-world-models.md) · [Robotics learning roadmaps and papers](topics/robotics-learning-roadmaps.md) · [Training reasoning models in simulation to use real robots](topics/simulation-trained-robot-use-agents.md)
+- **Robotics and embodied AI** · [Embo Cortex](topics/embo-cortex.md) · [The End of Robot Learning](topics/end-of-robot-learning.md) · [Was Robot Learning a Fake Problem?](topics/was-robot-learning-a-fake-problem.md) · [Gameplay data for action-conditioned world models](topics/gameplay-data-world-models.md) · [Robotics learning roadmaps and papers](topics/robotics-learning-roadmaps.md) · [Training reasoning models in simulation to use real robots](topics/simulation-trained-robot-use-agents.md) · [TensorOrbit learned simulator](topics/tensororbit.md)
 
 ## How to add a note
 
