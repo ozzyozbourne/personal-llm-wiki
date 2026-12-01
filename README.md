@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [JEPA information collapse on RAVEN](topics/jepa-raven-information-collapse.md)
 - **2026-12-01** · [DR Tulu 2](topics/dr-tulu-2.md)
 - **2026-12-01** · [Sequence-Level Score Centering](topics/sequence-level-score-centering.md)
 - **2026-12-01** · [RoboDojo simulation and evaluation lessons](topics/robodojo-simulation-lessons.md)
@@ -42,6 +43,7 @@ A running notebook of ideas worth revisiting.
 
 ## Topics
 
+- **Visual reasoning and representation learning** · [JEPA information collapse on RAVEN](topics/jepa-raven-information-collapse.md)
 - **Deep research agents** · [DR Tulu 2](topics/dr-tulu-2.md)
 - **RAG evaluation** · [UniCoRn benchmark for RAG](topics/unicorn-rag-benchmark.md)
 - **Recurrent models and memory** · [Continuous Memory Machine and Plastic CTM](topics/continuous-memory-machine.md)
