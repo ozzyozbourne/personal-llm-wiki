@@ -4,6 +4,8 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [Game Autoresearch Bench](topics/game-autoresearch-bench.md)
+- **2026-12-01** · [Blackwell SM120 barrier scoreboards](topics/blackwell-sm120-barrier-scoreboards.md)
 - **2026-12-01** · [TrenTorch learning modules](topics/trentorch-modules.md)
 - **2026-12-01** · [AutoScientist for inference tuning](topics/autoscientist-inference-tuning.md)
 - **2026-12-01** · [Stanford CS229 and CS230 cheat sheets](topics/stanford-ml-dl-cheat-sheets.md)
@@ -46,6 +48,8 @@ A running notebook of ideas worth revisiting.
 
 ## Topics
 
+- **AI research benchmarks** · [Game Autoresearch Bench](topics/game-autoresearch-bench.md)
+- **GPU architecture** · [Blackwell SM120 barrier scoreboards](topics/blackwell-sm120-barrier-scoreboards.md)
 - **Inference performance** · [AutoScientist for inference tuning](topics/autoscientist-inference-tuning.md)
 - **Machine learning foundations** · [Stanford CS229 and CS230 cheat sheets](topics/stanford-ml-dl-cheat-sheets.md)
 - **Visual reasoning and representation learning** · [JEPA information collapse on RAVEN](topics/jepa-raven-information-collapse.md)
