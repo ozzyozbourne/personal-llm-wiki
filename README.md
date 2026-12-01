@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [Looped Gemma 4 in MLX](topics/looped-gemma-4-mlx.md)
 - **2026-12-01** · [LLM inference engine from scratch](topics/llm-inference-engine-from-scratch.md)
 - **2026-12-01** · [So How Big Is the Sim-to-Real Gap?](topics/sim-to-real-gap-toru-lin.md)
 - **2026-12-01** · [Berkeley NLP at NeurIPS 2026](topics/berkeley-nlp-neurips-2026.md)
@@ -70,7 +71,7 @@ A running notebook of ideas worth revisiting.
 - **Diffusion models and memorization** · [RADS for diffusion memorization](topics/rads-diffusion-memorization.md) · [Understanding Diffusion Models](topics/understanding-diffusion-models.md) · [TokenDial for controllable video diffusion](topics/tokendial.md)
 - **Formal methods and verification** · [Formal methods education at Brown CS](topics/brown-formal-methods-education.md) · [Interpretable proof tooling with SMT](topics/interpretable-proof-tooling.md)
 - **Model initialization and optimization** · [Transferring Architecture as an Optimization Prior](topics/architecture-as-optimization-prior.md)
-- **Looped transformer architectures** · [Mixture-of-Loops Transformer](topics/mixture-of-loops-transformer.md)
+- **Looped transformer architectures** · [Mixture-of-Loops Transformer](topics/mixture-of-loops-transformer.md) · [Looped Gemma 4 in MLX](topics/looped-gemma-4-mlx.md)
 - **Agent evaluation** · [Hurdle agent evaluations](topics/hurdle-agent-evals.md) · [Anthropic webinar on agent evals](topics/anthropic-agent-evals-webinar.md)
 - **Scaling laws and training dynamics** · [Universal scaling law](topics/universal-scaling-law.md)
 - **AI engineering and research projects** · [Project ideas for enterprise AI and AI research](topics/enterprise-ai-and-research-projects.md)
