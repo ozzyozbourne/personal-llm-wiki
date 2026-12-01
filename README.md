@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [AutoScientist for inference tuning](topics/autoscientist-inference-tuning.md)
 - **2026-12-01** · [Stanford CS229 and CS230 cheat sheets](topics/stanford-ml-dl-cheat-sheets.md)
 - **2026-12-01** · [JEPA information collapse on RAVEN](topics/jepa-raven-information-collapse.md)
 - **2026-12-01** · [DR Tulu 2](topics/dr-tulu-2.md)
@@ -44,6 +45,7 @@ A running notebook of ideas worth revisiting.
 
 ## Topics
 
+- **Inference performance** · [AutoScientist for inference tuning](topics/autoscientist-inference-tuning.md)
 - **Machine learning foundations** · [Stanford CS229 and CS230 cheat sheets](topics/stanford-ml-dl-cheat-sheets.md)
 - **Visual reasoning and representation learning** · [JEPA information collapse on RAVEN](topics/jepa-raven-information-collapse.md)
 - **Deep research agents** · [DR Tulu 2](topics/dr-tulu-2.md)
