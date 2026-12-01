@@ -4,6 +4,9 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [In-context learning in video models](topics/video-model-in-context-learning.md)
+- **2026-12-01** · [Mega MoE load balancing](topics/mega-moe-load-balancing.md)
+- **2026-12-01** · [Teal kernel compilation](topics/teal-kernel-compilation.md)
 - **2026-12-01** · [Formally verified compilation from sequential code to dataflow](topics/verified-sequential-to-dataflow.md)
 - **2026-12-01** · [Cléo robot development agent](topics/cleo-robot-development-agent.md)
 - **2026-12-01** · [Looped Gemma 4 in MLX](topics/looped-gemma-4-mlx.md)
@@ -69,9 +72,9 @@ A running notebook of ideas worth revisiting.
 - **RAG evaluation** · [UniCoRn benchmark for RAG](topics/unicorn-rag-benchmark.md)
 - **Recurrent models and memory** · [Continuous Memory Machine and Plastic CTM](topics/continuous-memory-machine.md)
 - **Agent infrastructure** · [TimeTravelContainer](topics/timetravelcontainer.md) · [Distributed systems patterns for agents](topics/distributed-systems-agent-patterns.md) · [AgentBox for multi-agent research](topics/agentbox.md)
-- **Distributed ML systems** · [Distributed ML Systems (DistML)](topics/distml-course.md) · [TrenTorch learning modules](topics/trentorch-modules.md)
-- **Diffusion models and memorization** · [RADS for diffusion memorization](topics/rads-diffusion-memorization.md) · [Understanding Diffusion Models](topics/understanding-diffusion-models.md) · [TokenDial for controllable video diffusion](topics/tokendial.md)
-- **Formal methods and verification** · [Formal methods education at Brown CS](topics/brown-formal-methods-education.md) · [Interpretable proof tooling with SMT](topics/interpretable-proof-tooling.md) · [Formally verified compilation from sequential code to dataflow](topics/verified-sequential-to-dataflow.md)
+- **Distributed ML systems** · [Distributed ML Systems (DistML)](topics/distml-course.md) · [TrenTorch learning modules](topics/trentorch-modules.md) · [Mega MoE load balancing](topics/mega-moe-load-balancing.md)
+- **Diffusion models and memorization** · [RADS for diffusion memorization](topics/rads-diffusion-memorization.md) · [Understanding Diffusion Models](topics/understanding-diffusion-models.md) · [TokenDial for controllable video diffusion](topics/tokendial.md) · [In-context learning in video models](topics/video-model-in-context-learning.md)
+- **Formal methods and verification** · [Formal methods education at Brown CS](topics/brown-formal-methods-education.md) · [Interpretable proof tooling with SMT](topics/interpretable-proof-tooling.md) · [Formally verified compilation from sequential code to dataflow](topics/verified-sequential-to-dataflow.md) · [Teal kernel compilation](topics/teal-kernel-compilation.md)
 - **Model initialization and optimization** · [Transferring Architecture as an Optimization Prior](topics/architecture-as-optimization-prior.md)
 - **Looped transformer architectures** · [Mixture-of-Loops Transformer](topics/mixture-of-loops-transformer.md) · [Looped Gemma 4 in MLX](topics/looped-gemma-4-mlx.md)
 - **Agent evaluation** · [Hurdle agent evaluations](topics/hurdle-agent-evals.md) · [Anthropic webinar on agent evals](topics/anthropic-agent-evals-webinar.md)
