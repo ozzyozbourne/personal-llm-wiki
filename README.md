@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-11-30** · [RADS for diffusion memorization](topics/rads-diffusion-memorization.md)
 - **2026-11-30** · [Formal methods education at Brown CS](topics/brown-formal-methods-education.md)
 - **2026-11-30** · [Transferring Architecture as an Optimization Prior](topics/architecture-as-optimization-prior.md)
 - **2026-11-30** · [Mixture-of-Loops Transformer](topics/mixture-of-loops-transformer.md)
@@ -26,6 +27,7 @@ A running notebook of ideas worth revisiting.
 
 ## Topics
 
+- **Diffusion models and memorization** · [RADS for diffusion memorization](topics/rads-diffusion-memorization.md)
 - **Formal methods and verification** · [Formal methods education at Brown CS](topics/brown-formal-methods-education.md)
 - **Model initialization and optimization** · [Transferring Architecture as an Optimization Prior](topics/architecture-as-optimization-prior.md)
 - **Looped transformer architectures** · [Mixture-of-Loops Transformer](topics/mixture-of-loops-transformer.md)
