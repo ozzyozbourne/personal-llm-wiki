@@ -4,6 +4,8 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [Evaluating agent skills](topics/evaluating-agent-skills.md)
+- **2026-12-01** · [Real2Worlds2Real](topics/real2worlds2real.md)
 - **2026-12-01** · [Alem multi-agent coordination benchmark](topics/alem-multi-agent-benchmark.md)
 - **2026-12-01** · [Nebius Rubin inference efficiency](topics/nebius-rubin-inference-efficiency.md)
 - **2026-12-01** · [Home-cluster inference for a 180B MoE](topics/home-cluster-moe-inference.md)
@@ -82,7 +84,7 @@ A running notebook of ideas worth revisiting.
 - **Formal methods and verification** · [Formal methods education at Brown CS](topics/brown-formal-methods-education.md) · [Interpretable proof tooling with SMT](topics/interpretable-proof-tooling.md) · [Formally verified compilation from sequential code to dataflow](topics/verified-sequential-to-dataflow.md) · [Teal kernel compilation](topics/teal-kernel-compilation.md)
 - **Model initialization and optimization** · [Transferring Architecture as an Optimization Prior](topics/architecture-as-optimization-prior.md)
 - **Looped transformer architectures** · [Mixture-of-Loops Transformer](topics/mixture-of-loops-transformer.md) · [Looped Gemma 4 in MLX](topics/looped-gemma-4-mlx.md)
-- **Agent evaluation** · [Hurdle agent evaluations](topics/hurdle-agent-evals.md) · [Anthropic webinar on agent evals](topics/anthropic-agent-evals-webinar.md) · [Alem multi-agent coordination benchmark](topics/alem-multi-agent-benchmark.md)
+- **Agent evaluation** · [Hurdle agent evaluations](topics/hurdle-agent-evals.md) · [Anthropic webinar on agent evals](topics/anthropic-agent-evals-webinar.md) · [Alem multi-agent coordination benchmark](topics/alem-multi-agent-benchmark.md) · [Evaluating agent skills](topics/evaluating-agent-skills.md)
 - **Scaling laws and training dynamics** · [Universal scaling law](topics/universal-scaling-law.md)
 - **AI engineering and research projects** · [Project ideas for enterprise AI and AI research](topics/enterprise-ai-and-research-projects.md)
 - **LLM evaluation and long-context reasoning** · [Extraneous cognitive load in LLMs](topics/extraneous-cognitive-load-llms.md)
@@ -91,7 +93,7 @@ A running notebook of ideas worth revisiting.
 - **Continual learning and model merging** · [Nimbus and Bézier manifolds for model merging](topics/nimbus-model-merging.md)
 - **Recursive reasoning and graph neural networks** · [Tiny Recursive Message Passing](topics/tiny-recursive-message-passing.md)
 - **AI research and literature discovery** · [NeurIPS 2026 research map](topics/neurips-2026-research-map.md) · [Berkeley NLP at NeurIPS 2026](topics/berkeley-nlp-neurips-2026.md)
-- **Robotics and embodied AI** · [Embo Cortex](topics/embo-cortex.md) · [The End of Robot Learning](topics/end-of-robot-learning.md) · [Was Robot Learning a Fake Problem?](topics/was-robot-learning-a-fake-problem.md) · [Gameplay data for action-conditioned world models](topics/gameplay-data-world-models.md) · [Robotics learning roadmaps and papers](topics/robotics-learning-roadmaps.md) · [Training reasoning models in simulation to use real robots](topics/simulation-trained-robot-use-agents.md) · [TensorOrbit learned simulator](topics/tensororbit.md) · [SpatialToM benchmark](topics/spatialtom.md) · [CPU-only MuJoCo digital twin for ROBOCON](topics/robocon-mujoco-digital-twin.md) · [SuperMimic Speedrun and world-model architecture](topics/supermimic-speedrun.md) · [RoboDojo simulation and evaluation lessons](topics/robodojo-simulation-lessons.md) · [So How Big Is the Sim-to-Real Gap?](topics/sim-to-real-gap-toru-lin.md) · [Cléo robot development agent](topics/cleo-robot-development-agent.md)
+- **Robotics and embodied AI** · [Embo Cortex](topics/embo-cortex.md) · [The End of Robot Learning](topics/end-of-robot-learning.md) · [Was Robot Learning a Fake Problem?](topics/was-robot-learning-a-fake-problem.md) · [Gameplay data for action-conditioned world models](topics/gameplay-data-world-models.md) · [Robotics learning roadmaps and papers](topics/robotics-learning-roadmaps.md) · [Training reasoning models in simulation to use real robots](topics/simulation-trained-robot-use-agents.md) · [TensorOrbit learned simulator](topics/tensororbit.md) · [SpatialToM benchmark](topics/spatialtom.md) · [CPU-only MuJoCo digital twin for ROBOCON](topics/robocon-mujoco-digital-twin.md) · [SuperMimic Speedrun and world-model architecture](topics/supermimic-speedrun.md) · [RoboDojo simulation and evaluation lessons](topics/robodojo-simulation-lessons.md) · [So How Big Is the Sim-to-Real Gap?](topics/sim-to-real-gap-toru-lin.md) · [Cléo robot development agent](topics/cleo-robot-development-agent.md) · [Real2Worlds2Real](topics/real2worlds2real.md)
 
 ## How to add a note
 
