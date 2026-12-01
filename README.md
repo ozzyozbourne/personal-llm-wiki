@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-11-30** · [Understanding Diffusion Models](topics/understanding-diffusion-models.md)
 - **2026-11-30** · [Continuous Memory Machine and Plastic CTM](topics/continuous-memory-machine.md)
 - **2026-11-30** · [Distributed systems patterns for agents](topics/distributed-systems-agent-patterns.md)
 - **2026-11-30** · [TimeTravelContainer](topics/timetravelcontainer.md)
@@ -34,7 +35,7 @@ A running notebook of ideas worth revisiting.
 - **Recurrent models and memory** · [Continuous Memory Machine and Plastic CTM](topics/continuous-memory-machine.md)
 - **Agent infrastructure** · [TimeTravelContainer](topics/timetravelcontainer.md) · [Distributed systems patterns for agents](topics/distributed-systems-agent-patterns.md)
 - **Distributed ML systems** · [Distributed ML Systems (DistML)](topics/distml-course.md)
-- **Diffusion models and memorization** · [RADS for diffusion memorization](topics/rads-diffusion-memorization.md)
+- **Diffusion models and memorization** · [RADS for diffusion memorization](topics/rads-diffusion-memorization.md) · [Understanding Diffusion Models](topics/understanding-diffusion-models.md)
 - **Formal methods and verification** · [Formal methods education at Brown CS](topics/brown-formal-methods-education.md)
 - **Model initialization and optimization** · [Transferring Architecture as an Optimization Prior](topics/architecture-as-optimization-prior.md)
 - **Looped transformer architectures** · [Mixture-of-Loops Transformer](topics/mixture-of-loops-transformer.md)
