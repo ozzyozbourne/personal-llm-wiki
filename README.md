@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-11-30** · [Anthropic webinar on agent evals](topics/anthropic-agent-evals-webinar.md)
 - **2026-11-30** · [Hurdle agent evaluations](topics/hurdle-agent-evals.md)
 - **2026-11-30** · [Universal scaling law](topics/universal-scaling-law.md)
 - **2026-11-30** · [Project ideas for enterprise AI and AI research](topics/enterprise-ai-and-research-projects.md)
@@ -20,7 +21,7 @@ A running notebook of ideas worth revisiting.
 
 ## Topics
 
-- **Agent evaluation** · [Hurdle agent evaluations](topics/hurdle-agent-evals.md)
+- **Agent evaluation** · [Hurdle agent evaluations](topics/hurdle-agent-evals.md) · [Anthropic webinar on agent evals](topics/anthropic-agent-evals-webinar.md)
 - **Scaling laws and training dynamics** · [Universal scaling law](topics/universal-scaling-law.md)
 - **AI engineering and research projects** · [Project ideas for enterprise AI and AI research](topics/enterprise-ai-and-research-projects.md)
 - **LLM evaluation and long-context reasoning** · [Extraneous cognitive load in LLMs](topics/extraneous-cognitive-load-llms.md)
