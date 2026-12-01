@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [Berkeley NLP at NeurIPS 2026](topics/berkeley-nlp-neurips-2026.md)
 - **2026-12-01** · [Multimodal alignment with text JEPA](topics/text-jepa-multimodal-alignment.md)
 - **2026-12-01** · [GEPA-Curator](topics/gepa-curator.md)
 - **2026-12-01** · [NVIDIA and Cerebras disaggregated inference](topics/nvidia-cerebras-disaggregated-inference.md)
@@ -76,7 +77,7 @@ A running notebook of ideas worth revisiting.
 - **Data infrastructure** · [Redpanda R2](topics/redpanda-r2.md)
 - **Continual learning and model merging** · [Nimbus and Bézier manifolds for model merging](topics/nimbus-model-merging.md)
 - **Recursive reasoning and graph neural networks** · [Tiny Recursive Message Passing](topics/tiny-recursive-message-passing.md)
-- **AI research and literature discovery** · [NeurIPS 2026 research map](topics/neurips-2026-research-map.md)
+- **AI research and literature discovery** · [NeurIPS 2026 research map](topics/neurips-2026-research-map.md) · [Berkeley NLP at NeurIPS 2026](topics/berkeley-nlp-neurips-2026.md)
 - **Robotics and embodied AI** · [Embo Cortex](topics/embo-cortex.md) · [The End of Robot Learning](topics/end-of-robot-learning.md) · [Was Robot Learning a Fake Problem?](topics/was-robot-learning-a-fake-problem.md) · [Gameplay data for action-conditioned world models](topics/gameplay-data-world-models.md) · [Robotics learning roadmaps and papers](topics/robotics-learning-roadmaps.md) · [Training reasoning models in simulation to use real robots](topics/simulation-trained-robot-use-agents.md) · [TensorOrbit learned simulator](topics/tensororbit.md) · [SpatialToM benchmark](topics/spatialtom.md) · [CPU-only MuJoCo digital twin for ROBOCON](topics/robocon-mujoco-digital-twin.md) · [SuperMimic Speedrun and world-model architecture](topics/supermimic-speedrun.md) · [RoboDojo simulation and evaluation lessons](topics/robodojo-simulation-lessons.md)
 
 ## How to add a note
