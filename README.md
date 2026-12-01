@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-11-30** · [Universal scaling law](topics/universal-scaling-law.md)
 - **2026-11-30** · [Project ideas for enterprise AI and AI research](topics/enterprise-ai-and-research-projects.md)
 - **2026-11-30** · [Extraneous cognitive load in LLMs](topics/extraneous-cognitive-load-llms.md)
 - **2026-11-30** · [Gameplay data for action-conditioned world models](topics/gameplay-data-world-models.md)
@@ -18,6 +19,7 @@ A running notebook of ideas worth revisiting.
 
 ## Topics
 
+- **Scaling laws and training dynamics** · [Universal scaling law](topics/universal-scaling-law.md)
 - **AI engineering and research projects** · [Project ideas for enterprise AI and AI research](topics/enterprise-ai-and-research-projects.md)
 - **LLM evaluation and long-context reasoning** · [Extraneous cognitive load in LLMs](topics/extraneous-cognitive-load-llms.md)
 - **LLM post-training** · [Population-Based Post-Training](topics/population-based-post-training.md)
