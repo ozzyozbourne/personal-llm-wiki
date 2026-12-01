@@ -4,6 +4,8 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [Verifiable On-Policy Distillation](topics/verifiable-on-policy-distillation.md)
+- **2026-12-01** · [Architecture as an optimization prior (author thread added)](topics/architecture-as-optimization-prior.md)
 - **2026-12-01** · [In-context learning in video models](topics/video-model-in-context-learning.md)
 - **2026-12-01** · [Mega MoE load balancing](topics/mega-moe-load-balancing.md)
 - **2026-12-01** · [Teal kernel compilation](topics/teal-kernel-compilation.md)
@@ -81,7 +83,7 @@ A running notebook of ideas worth revisiting.
 - **Scaling laws and training dynamics** · [Universal scaling law](topics/universal-scaling-law.md)
 - **AI engineering and research projects** · [Project ideas for enterprise AI and AI research](topics/enterprise-ai-and-research-projects.md)
 - **LLM evaluation and long-context reasoning** · [Extraneous cognitive load in LLMs](topics/extraneous-cognitive-load-llms.md)
-- **LLM post-training** · [Population-Based Post-Training](topics/population-based-post-training.md) · [Sequence-Level Score Centering](topics/sequence-level-score-centering.md) · [GEPA-Curator](topics/gepa-curator.md)
+- **LLM post-training** · [Population-Based Post-Training](topics/population-based-post-training.md) · [Sequence-Level Score Centering](topics/sequence-level-score-centering.md) · [GEPA-Curator](topics/gepa-curator.md) · [Verifiable On-Policy Distillation](topics/verifiable-on-policy-distillation.md)
 - **Data infrastructure** · [Redpanda R2](topics/redpanda-r2.md)
 - **Continual learning and model merging** · [Nimbus and Bézier manifolds for model merging](topics/nimbus-model-merging.md)
 - **Recursive reasoning and graph neural networks** · [Tiny Recursive Message Passing](topics/tiny-recursive-message-passing.md)
