@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [Understanding Reasoning from Pretraining to Post-Training](topics/reasoning-pretraining-to-post-training.md)
 - **2026-12-01** · [Deep Reinforcement Learning: From First Principles to Reasoning Models](topics/deep-reinforcement-learning-bista.md)
 - **2026-12-01** · [Dex-S0 dexterous hand controller](topics/dex-s0.md)
 - **2026-12-01** · [RawVLA adaptive robot vision](topics/rawvla.md)
@@ -93,7 +94,7 @@ A running notebook of ideas worth revisiting.
 - **Scaling laws and training dynamics** · [Universal scaling law](topics/universal-scaling-law.md)
 - **AI engineering and research projects** · [Project ideas for enterprise AI and AI research](topics/enterprise-ai-and-research-projects.md)
 - **LLM evaluation and long-context reasoning** · [Extraneous cognitive load in LLMs](topics/extraneous-cognitive-load-llms.md)
-- **LLM post-training** · [Population-Based Post-Training](topics/population-based-post-training.md) · [Sequence-Level Score Centering](topics/sequence-level-score-centering.md) · [GEPA-Curator](topics/gepa-curator.md) · [Verifiable On-Policy Distillation](topics/verifiable-on-policy-distillation.md)
+- **LLM post-training** · [Population-Based Post-Training](topics/population-based-post-training.md) · [Sequence-Level Score Centering](topics/sequence-level-score-centering.md) · [GEPA-Curator](topics/gepa-curator.md) · [Verifiable On-Policy Distillation](topics/verifiable-on-policy-distillation.md) · [Understanding Reasoning from Pretraining to Post-Training](topics/reasoning-pretraining-to-post-training.md)
 - **Data infrastructure** · [Redpanda R2](topics/redpanda-r2.md)
 - **Continual learning and model merging** · [Nimbus and Bézier manifolds for model merging](topics/nimbus-model-merging.md)
 - **Recursive reasoning and graph neural networks** · [Tiny Recursive Message Passing](topics/tiny-recursive-message-passing.md)
