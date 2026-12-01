@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-11-30** · [Redpanda R2](topics/redpanda-r2.md)
 - **2026-11-30** · [Nimbus and Bézier manifolds for model merging](topics/nimbus-model-merging.md)
 - **2026-11-30** · [Was Robot Learning a Fake Problem?](topics/was-robot-learning-a-fake-problem.md)
 - **2026-11-30** · [Tiny Recursive Message Passing](topics/tiny-recursive-message-passing.md)
@@ -13,6 +14,7 @@ A running notebook of ideas worth revisiting.
 
 ## Topics
 
+- **Data infrastructure** · [Redpanda R2](topics/redpanda-r2.md)
 - **Continual learning and model merging** · [Nimbus and Bézier manifolds for model merging](topics/nimbus-model-merging.md)
 - **Recursive reasoning and graph neural networks** · [Tiny Recursive Message Passing](topics/tiny-recursive-message-passing.md)
 - **AI research and literature discovery** · [NeurIPS 2026 research map](topics/neurips-2026-research-map.md)
