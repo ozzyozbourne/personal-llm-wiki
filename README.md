@@ -4,6 +4,8 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [Alem multi-agent coordination benchmark](topics/alem-multi-agent-benchmark.md)
+- **2026-12-01** · [Nebius Rubin inference efficiency](topics/nebius-rubin-inference-efficiency.md)
 - **2026-12-01** · [Home-cluster inference for a 180B MoE](topics/home-cluster-moe-inference.md)
 - **2026-12-01** · [Verifiable On-Policy Distillation](topics/verifiable-on-policy-distillation.md)
 - **2026-12-01** · [Architecture as an optimization prior (author thread added)](topics/architecture-as-optimization-prior.md)
@@ -68,7 +70,7 @@ A running notebook of ideas worth revisiting.
 - **Multimodal adaptation** · [Audio inputs for frozen Inkling 2 Mini](topics/inkling-audio-ridge-adapter.md) · [Multimodal alignment with text JEPA](topics/text-jepa-multimodal-alignment.md)
 - **AI research benchmarks** · [Game Autoresearch Bench](topics/game-autoresearch-bench.md)
 - **GPU architecture** · [Blackwell SM120 barrier scoreboards](topics/blackwell-sm120-barrier-scoreboards.md)
-- **Inference performance** · [AutoScientist for inference tuning](topics/autoscientist-inference-tuning.md) · [NVIDIA and Cerebras disaggregated inference](topics/nvidia-cerebras-disaggregated-inference.md) · [LLM inference engine from scratch](topics/llm-inference-engine-from-scratch.md) · [Home-cluster inference for a 180B MoE](topics/home-cluster-moe-inference.md)
+- **Inference performance** · [AutoScientist for inference tuning](topics/autoscientist-inference-tuning.md) · [NVIDIA and Cerebras disaggregated inference](topics/nvidia-cerebras-disaggregated-inference.md) · [LLM inference engine from scratch](topics/llm-inference-engine-from-scratch.md) · [Home-cluster inference for a 180B MoE](topics/home-cluster-moe-inference.md) · [Nebius Rubin inference efficiency](topics/nebius-rubin-inference-efficiency.md)
 - **Machine learning foundations** · [Stanford CS229 and CS230 cheat sheets](topics/stanford-ml-dl-cheat-sheets.md)
 - **Visual reasoning and representation learning** · [JEPA information collapse on RAVEN](topics/jepa-raven-information-collapse.md)
 - **Deep research agents** · [DR Tulu 2](topics/dr-tulu-2.md)
@@ -80,7 +82,7 @@ A running notebook of ideas worth revisiting.
 - **Formal methods and verification** · [Formal methods education at Brown CS](topics/brown-formal-methods-education.md) · [Interpretable proof tooling with SMT](topics/interpretable-proof-tooling.md) · [Formally verified compilation from sequential code to dataflow](topics/verified-sequential-to-dataflow.md) · [Teal kernel compilation](topics/teal-kernel-compilation.md)
 - **Model initialization and optimization** · [Transferring Architecture as an Optimization Prior](topics/architecture-as-optimization-prior.md)
 - **Looped transformer architectures** · [Mixture-of-Loops Transformer](topics/mixture-of-loops-transformer.md) · [Looped Gemma 4 in MLX](topics/looped-gemma-4-mlx.md)
-- **Agent evaluation** · [Hurdle agent evaluations](topics/hurdle-agent-evals.md) · [Anthropic webinar on agent evals](topics/anthropic-agent-evals-webinar.md)
+- **Agent evaluation** · [Hurdle agent evaluations](topics/hurdle-agent-evals.md) · [Anthropic webinar on agent evals](topics/anthropic-agent-evals-webinar.md) · [Alem multi-agent coordination benchmark](topics/alem-multi-agent-benchmark.md)
 - **Scaling laws and training dynamics** · [Universal scaling law](topics/universal-scaling-law.md)
 - **AI engineering and research projects** · [Project ideas for enterprise AI and AI research](topics/enterprise-ai-and-research-projects.md)
 - **LLM evaluation and long-context reasoning** · [Extraneous cognitive load in LLMs](topics/extraneous-cognitive-load-llms.md)
