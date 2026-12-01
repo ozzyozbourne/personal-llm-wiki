@@ -11,3 +11,5 @@ An endpoint scaling law anchors the metric’s absolute value. Scaling collapse 
 A well-calibrated trajectory can help estimate when a run will reach a target and identify when observed progress deviates from expectations. The practical question is how much calibration data you need for a new architecture, optimizer, or evaluation metric.
 
 [Preprint by Bu et al.](https://arxiv.org/abs/2611.35517)
+
+[Zhiqi Bu’s announcement thread](https://x.com/woodyx218/status/2127490205208948914)
