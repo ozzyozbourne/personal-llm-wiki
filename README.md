@@ -4,6 +4,7 @@ A running notebook of ideas worth revisiting.
 
 ## Daily log
 
+- **2026-12-01** · [LayerFS for agent workspaces](topics/layerfs.md)
 - **2026-12-01** · [Strands Factory](topics/strands-factory.md)
 - **2026-12-01** · [The Robot Frontier Is Accelerating](topics/robot-frontier-accelerating.md)
 - **2026-12-01** · [Evaluating agent traces](topics/evaluating-agent-traces.md)
@@ -104,7 +105,7 @@ A running notebook of ideas worth revisiting.
 - **Deep research agents** · [DR Tulu 2](topics/dr-tulu-2.md)
 - **RAG evaluation** · [UniCoRn benchmark for RAG](topics/unicorn-rag-benchmark.md)
 - **Recurrent models and memory** · [Continuous Memory Machine and Plastic CTM](topics/continuous-memory-machine.md)
-- **Agent infrastructure** · [TimeTravelContainer](topics/timetravelcontainer.md) · [Distributed systems patterns for agents](topics/distributed-systems-agent-patterns.md) · [AgentBox for multi-agent research](topics/agentbox.md) · [Measure Then Revise](topics/measure-then-revise-compute-routers.md) · [Kernel Series B and browser infrastructure](topics/kernel-series-b.md) · [Strands Factory](topics/strands-factory.md)
+- **Agent infrastructure** · [TimeTravelContainer](topics/timetravelcontainer.md) · [Distributed systems patterns for agents](topics/distributed-systems-agent-patterns.md) · [AgentBox for multi-agent research](topics/agentbox.md) · [Measure Then Revise](topics/measure-then-revise-compute-routers.md) · [Kernel Series B and browser infrastructure](topics/kernel-series-b.md) · [Strands Factory](topics/strands-factory.md) · [LayerFS for agent workspaces](topics/layerfs.md)
 - **Distributed ML systems** · [Distributed ML Systems (DistML)](topics/distml-course.md) · [TrenTorch learning modules](topics/trentorch-modules.md) · [Mega MoE load balancing](topics/mega-moe-load-balancing.md) · [CleanJepa training optimizations](topics/cleanjepa.md)
 - **Diffusion models and memorization** · [RADS for diffusion memorization](topics/rads-diffusion-memorization.md) · [Understanding Diffusion Models](topics/understanding-diffusion-models.md) · [TokenDial for controllable video diffusion](topics/tokendial.md) · [In-context learning in video models](topics/video-model-in-context-learning.md)
 - **Formal methods and verification** · [Formal methods education at Brown CS](topics/brown-formal-methods-education.md) · [Interpretable proof tooling with SMT](topics/interpretable-proof-tooling.md) · [Formally verified compilation from sequential code to dataflow](topics/verified-sequential-to-dataflow.md) · [Teal kernel compilation](topics/teal-kernel-compilation.md) · [sail-x86 formal ISA specification](topics/sail-x86.md) · [Correctness for modern systems software](topics/systems-software-correctness.md) · [Open-source game theory in Lean 4](topics/open-source-game-theory-lean.md)
